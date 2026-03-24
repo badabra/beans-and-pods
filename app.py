@@ -386,3 +386,12 @@ else:
         {'Indicateur':'Opportunite principale','Résultat':'Développer Online + cibler North/Central'},
     ]
     st.write(pd.DataFrame(synthese))
+
+# lien GitHub - dans la sidebar
+st.sidebar.markdown('---')
+st.sidebar.write('lien git hub :')
+st.sidebar.write('https://github.com/badabra/beans-and-pods')
+# lien GitHub - à la fin de chaque page
+st.markdown('---')
+st.write('lien git hub :')
+st.write('https://github.com/badabra/beans-and-pods')
